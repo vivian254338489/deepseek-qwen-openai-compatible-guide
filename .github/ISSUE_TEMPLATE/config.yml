@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security or sensitive data concern
+    url: https://github.com/vivian254338489/deepseek-qwen-openai-compatible-guide/security/advisories/new
+    about: Please avoid posting secrets, tokens, prompts, or private account data in public issues.

@@ -118,6 +118,7 @@ Before using any third-party gateway, verify:
 ## Docs
 
 - [Setup](docs/setup.md)
+- [SDK examples](docs/sdk-examples.md)
 - [Security](docs/security.md)
 - [Model routing](docs/model-routing.md)
 - [Troubleshooting](docs/troubleshooting.md)
